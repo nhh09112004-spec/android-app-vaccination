@@ -1,0 +1,40 @@
+{
+  "project_info": {
+    "project_number": "805313716429",
+    "firebase_url": "https://vaccination-34cbe-default-rtdb.asia-southeast1.firebasedatabase.app",
+    "project_id": "vaccination-34cbe",
+    "storage_bucket": "vaccination-34cbe.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:805313716429:android:3eb1855ce3603a2e888984",
+        "android_client_info": {
+          "package_name": "com.example.vaccination"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "805313716429-dlhvrke8ul90iugu73d6mbi1gft6a92c.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBOvwr37BMLIg9VIeh4QXKERuHP_EEZf6A"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "805313716429-dlhvrke8ul90iugu73d6mbi1gft6a92c.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

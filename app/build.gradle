@@ -1,0 +1,82 @@
+plugins {
+    // Ứng dụng plugin Android
+    alias(libs.plugins.android.application)
+    // Ứng dụng plugin Google Services cho Firebase
+    alias(libs.plugins.google.gms.google.services)
+}
+
+android {
+    namespace 'com.example.vaccination'
+    // Sử dụng Compile SDK 36 (hoặc phiên bản mới nhất bạn đang dùng)
+    compileSdk 36
+
+    defaultConfig {
+        applicationId "com.example.vaccination"
+        minSdk 24
+        targetSdk 36
+        versionCode 1
+        versionName "1.0"
+
+        testInstrumentationRunner "androidx.test.runner.AndroidJUnitRunner"
+    }
+
+    buildTypes {
+        release {
+            minifyEnabled false
+            proguardFiles getDefaultProguardFile('proguard-android-optimize.txt'), 'proguard-rules.pro'
+        }
+    }
+    compileOptions {
+        // Cấu hình tương thích Java 11
+        sourceCompatibility JavaVersion.VERSION_11
+        targetCompatibility JavaVersion.VERSION_11
+    }
+}
+
+dependencies {
+
+    // --- FIREBASE BILL OF MATERIALS (BOM) ĐỂ QUẢN LÝ PHIÊN BẢN TỰ ĐỘNG VÀ KHẮC PHỤC LỖI ---
+    // Sử dụng BOM để Gradle tự động tìm phiên bản mới nhất và tương thích cho tất cả các thư viện Firebase
+    implementation platform('com.google.firebase:firebase-bom:32.7.0') // ⭐ CẦN CẬP NHẬT VERSION NÀY THƯỜNG XUYÊN ⭐
+
+    // --- AndroidX & Google Core Libraries (Từ libs.versions.toml) ---
+    implementation libs.appcompat
+    implementation libs.material
+    implementation libs.activity
+    implementation libs.constraintlayout
+
+    // --- Firebase & Google Services (Không cần chỉ định phiên bản) ---
+    implementation libs.firebase.firestore // Đã có trong libs.versions.toml
+    implementation 'com.google.firebase:firebase-auth' // ⭐ ĐÃ SỬA LỖI BẰNG CÁCH DÙNG BOM ⭐
+
+    // Play Services
+    implementation libs.play.services.maps
+    implementation libs.play.services.location
+
+    // --- Thư viện khác ---
+    implementation libs.cardview
+
+    // Google Material (phiên bản 1.12.0)
+    implementation 'com.google.android.material:material:1.12.0' // Có thể bị dư nếu libs.material đã là 1.12.0
+
+    // GSON
+    implementation 'com.google.code.gson:gson:2.10.1'
+
+    // QR Code / Barcode (ZXing)
+    implementation 'com.google.zxing:core:3.4.1'
+    implementation 'com.journeyapps:zxing-android-embedded:4.3.0'
+
+    // Maps Utility
+    implementation 'com.google.maps.android:android-maps-utils:3.8.0'
+
+    // Chart (MPAndroidChart) 🚀
+    implementation 'com.github.PhilJay:MPAndroidChart:v3.1.0'
+
+    implementation 'com.github.PhilJay:MPAndroidChart:v3.1.0'
+
+
+    // --- Testing ---
+    testImplementation libs.junit
+    androidTestImplementation libs.ext.junit
+    androidTestImplementation libs.espresso.core
+}

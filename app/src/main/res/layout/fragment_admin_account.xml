@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:padding="24dp"
+    android:background="#f8f9fa">
+
+    <!-- Header -->
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Administrator Account Information"
+        android:textSize="22sp"
+        android:textStyle="bold"
+        android:textColor="#343a40"
+        android:layout_marginBottom="24dp"
+        android:gravity="center_horizontal" />
+
+    <!-- Thông tin Chi tiết -->
+    <androidx.cardview.widget.CardView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        app:cardCornerRadius="12dp"
+        app:cardElevation="4dp"
+        android:layout_marginBottom="24dp">
+
+        <TextView
+            android:id="@+id/tvAdminAccountDetails"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:padding="16dp"
+            android:text="Loading information..."
+            android:textSize="16sp"
+            android:lineSpacingExtra="4dp"
+            android:textColor="#495057" />
+
+    </androidx.cardview.widget.CardView>
+
+    <!-- Nút Đăng Xuất -->
+    <com.google.android.material.button.MaterialButton
+        android:id="@+id/btnAdminAccountLogout"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="LOG OUT"
+        android:textColor="@android:color/white"
+        app:backgroundTint="@android:color/holo_red_dark"
+        android:paddingTop="12dp"
+        android:paddingBottom="12dp"
+        app:cornerRadius="12dp" />
+
+</LinearLayout>

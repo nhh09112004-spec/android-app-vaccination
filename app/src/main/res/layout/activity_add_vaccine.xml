@@ -1,0 +1,136 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@drawable/bg_gradient_light"
+    android:padding="20dp">
+
+    <LinearLayout
+        android:orientation="vertical"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:gravity="center_horizontal">
+
+        <!-- Tiêu đề -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Add New Vaccine"
+            android:textSize="24sp"
+            android:textStyle="bold"
+            android:textColor="#2C3E50"
+            android:layout_marginBottom="16dp"
+            android:shadowColor="#B0BEC5"
+            android:shadowDx="1"
+            android:shadowDy="1"
+            android:shadowRadius="2" />
+
+        <!-- Thẻ chứa nội dung -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:padding="20dp"
+            android:background="@drawable/bg_card_white"
+            android:elevation="8dp"
+            android:clipToOutline="true">
+
+            <EditText
+                android:id="@+id/etName"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:hint="Vaccine Name"
+                android:drawableStart="@android:drawable/ic_input_add"
+                android:drawablePadding="8dp"
+                android:padding="12dp"
+                android:background="@drawable/bg_edittext" />
+
+            <EditText
+                android:id="@+id/etDescription"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:hint="Description"
+                android:inputType="textMultiLine"
+                android:minLines="3"
+                android:gravity="top"
+                android:layout_marginTop="8dp"
+                android:padding="12dp"
+                android:background="@drawable/bg_edittext" />
+
+            <EditText
+                android:id="@+id/etExpiry"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:hint="Expiry Date (dd/MM/yyyy)"
+                android:layout_marginTop="8dp"
+                android:padding="12dp"
+                android:drawableStart="@android:drawable/ic_menu_today"
+                android:background="@drawable/bg_edittext" />
+
+            <EditText
+                android:id="@+id/etProduction"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:hint="Production Date (dd/MM/yyyy)"
+                android:layout_marginTop="8dp"
+                android:padding="12dp"
+                android:drawableStart="@android:drawable/ic_menu_today"
+                android:background="@drawable/bg_edittext" />
+
+            <EditText
+                android:id="@+id/etManufacturer"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:hint="Manufacturer"
+                android:layout_marginTop="8dp"
+                android:padding="12dp"
+                android:drawableStart="@android:drawable/ic_menu_edit"
+                android:background="@drawable/bg_edittext" />
+
+            <EditText
+                android:id="@+id/etPrice"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:hint="Price"
+                android:inputType="numberDecimal"
+                android:layout_marginTop="8dp"
+                android:padding="12dp"
+                android:drawableStart="@android:drawable/ic_menu_sort_by_size"
+                android:background="@drawable/bg_edittext" />
+
+            <EditText
+                android:id="@+id/etTotalDoses"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:hint="Total Doses"
+                android:inputType="number"
+                android:layout_marginTop="8dp"
+                android:padding="12dp"
+                android:drawableStart="@android:drawable/ic_menu_manage"
+                android:background="@drawable/bg_edittext" />
+
+            <EditText
+                android:id="@+id/etImageUrl"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:hint="Image Name (e.g. pfizer, moderna)"
+                android:layout_marginTop="8dp"
+                android:padding="12dp"
+                android:drawableStart="@android:drawable/ic_menu_camera"
+                android:background="@drawable/bg_edittext" />
+
+            <Button
+                android:id="@+id/btnUpload"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Add Vaccine"
+                android:textStyle="bold"
+                android:textColor="#FFFFFF"
+                android:layout_marginTop="20dp"
+                android:backgroundTint="#43A047"
+                android:drawableStart="@android:drawable/ic_menu_send"
+                android:drawablePadding="8dp"
+                android:padding="12dp" />
+        </LinearLayout>
+    </LinearLayout>
+</ScrollView>

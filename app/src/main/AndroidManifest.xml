@@ -1,0 +1,92 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools">
+
+    <uses-permission android:name="android.permission.CAMERA" />
+
+    <uses-permission android:name="android.permission.INTERNET" />
+    <uses-permission android:name="android.permission.ACCESS_FINE_LOCATION"/>
+    <uses-permission android:name="android.permission.ACCESS_COARSE_LOCATION"/>
+    <uses-permission android:name="android.permission.WRITE_EXTERNAL_STORAGE"/>
+    <uses-feature android:name="android.hardware.camera" android:required="false" />
+
+    <application
+        android:allowBackup="true"
+        android:dataExtractionRules="@xml/data_extraction_rules"
+        android:fullBackupContent="@xml/backup_rules"
+        android:icon="@mipmap/ic_launcher"
+        android:label="@string/app_name"
+        android:roundIcon="@mipmap/ic_launcher_round"
+        android:supportsRtl="true"
+        android:theme="@style/Theme.Vaccination">
+
+        <provider
+            android:name="androidx.core.content.FileProvider"
+            android:authorities="${applicationId}.provider"
+            android:exported="false"
+            android:grantUriPermissions="true">
+            <meta-data
+                android:name="android.support.FILE_PROVIDER_PATHS"
+                android:resource="@xml/provider_paths" />
+        </provider>
+
+
+        <activity
+            android:name=".MainActivity"
+            android:exported="true"
+            android:windowSoftInputMode="adjustResize|stateHidden">
+
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+
+        <activity android:name=".ui.citizen.MainMenuActivity" android:exported="false" android:windowSoftInputMode="adjustPan|stateHidden" />
+        <activity android:name=".ui.citizen.BookingCitizen" android:exported="false" />
+        <activity android:name=".ui.citizen.AppointmentActivity" android:exported="false" />
+        <activity android:name=".ui.admin.AdminMainActivity" />
+        <activity android:name=".ui.clinic.ClinicHomeActivity" />
+        <activity android:name=".ui.admin.InventoryActivity" />
+        <activity android:name=".ui.citizen.CampaignDetailActivity" android:exported="false"></activity>
+        <activity android:name=".ui.citizen.ClinicListActivity" android:exported="false"></activity>
+        <activity android:name=".ui.citizen.ClinicMapActivity" android:exported="false"></activity>
+        <activity android:name=".ui.citizen.VaccineDetailActivity" android:exported="false"></activity>
+        <activity android:name=".RegisterActivity" android:exported="false"></activity>
+        <activity android:name="com.journeyapps.barcodescanner.CaptureActivity" android:screenOrientation="portrait" android:stateNotNeeded="true" tools:replace="android:screenOrientation" />
+        <activity android:name=".ui.citizen.CitizenHomeActivity" android:exported="true"></activity>
+        <activity android:name=".ui.citizen.NotificationsActivity" android:exported="false" />
+        <meta-data android:name="com.google.android.geo.API_KEY" android:value="AIzaSyBKP9msXkaFzNL64GpdGACaigrSYPIHK9o" />
+        <activity android:name=".ui.citizen.VaccinationHistoryActivity" android:exported="false" />
+        <activity android:name=".ui.clinic.AllAppointmentsActivity" />
+        <activity android:name=".ui.clinic.AppointmentDetailActivity" />
+        <activity android:name=".ui.clinic.AddCampaignActivity" />
+        <activity android:name=".ui.clinic.EditCampaignActivity" />
+        <activity android:name=".ui.payment.VNPayPaymentActivity" />
+        <activity android:name=".ui.clinic.CLinic_certificate" />
+        <activity android:name=".ui.clinic.VaccinationRecordDetailActivity" />
+        <activity android:name=".ui.admin.UserManagementActivity" />
+        <activity android:name=".ui.admin.AnalyticsActivity" />
+        <activity android:name=".ui.admin.AddClinicActivity" />
+        <activity android:name=".ui.admin.AddVaccineActivity" />
+        <activity android:name=".ui.admin.AddInventoryActivity" />
+        <activity android:name=".ui.admin.EditClinicActivity" />
+        <activity android:name=".ui.admin.EditInventoryActivity" />
+        <activity android:name=".ui.admin.EditVaccineActivity" />
+        <activity android:name=".ChangePasswordActivity"/>
+        <activity android:name=".chat.ui.ChatListActivity"
+            android:label="Tin Nhắn" />
+
+        <activity android:name=".chat.ui.DoctorListActivity"
+            android:label="Chọn Bác sĩ" />
+
+        <activity android:name=".chat.ui.ChatDetailActivity"
+            android:label="Trò Chuyện"
+            android:windowSoftInputMode="adjustResize"/>
+
+
+
+
+
+    </application>
+</manifest>

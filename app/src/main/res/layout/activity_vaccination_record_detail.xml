@@ -1,0 +1,133 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#F5F7FA"
+    android:padding="20dp"
+    tools:context=".ui.clinic.VaccinationRecordDetailActivity">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical">
+
+        <!-- Tiêu đề -->
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="💉 Vaccination Record Details"
+            android:textSize="22sp"
+            android:textStyle="bold"
+            android:textColor="?attr/colorPrimary"
+            android:gravity="center"
+            android:layout_marginBottom="20dp" />
+
+        <!-- Card chứa thông tin -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:background="@android:color/white"
+            android:elevation="4dp"
+            android:padding="16dp"
+            android:layout_margin="4dp"
+            android:backgroundTintMode="src_in"
+            android:clipToOutline="true"
+            android:backgroundTint="@android:color/white"
+            android:layout_marginBottom="20dp">
+
+            <TableLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:stretchColumns="1">
+
+                <!-- Các dòng thông tin -->
+                <TableRow android:paddingBottom="10dp">
+                    <TextView android:text="Record ID:" style="@style/DetailLabel" />
+                    <TextView android:id="@+id/tv_detail_record_id"
+                        style="@style/DetailValue"
+                        tools:text="VR2500000R01" />
+                </TableRow>
+
+                <TableRow android:paddingBottom="10dp">
+                    <TextView android:text="Citizen Name:" style="@style/DetailLabel" />
+                    <TextView android:id="@+id/tv_detail_name"
+                        style="@style/DetailValue"
+                        tools:text="Nguyen Huu Hiep" />
+                </TableRow>
+
+                <TableRow android:paddingBottom="10dp">
+                    <TextView android:text="Citizen ID:" style="@style/DetailLabel" />
+                    <TextView android:id="@+id/tv_detail_id"
+                        style="@style/DetailValue"
+                        tools:text="CZ250000" />
+                </TableRow>
+
+                <TableRow android:paddingBottom="10dp">
+                    <TextView android:text="Gender:" style="@style/DetailLabel" />
+                    <TextView android:id="@+id/tv_detail_gender"
+                        style="@style/DetailValue"
+                        tools:text="Male" />
+                </TableRow>
+
+                <TableRow android:paddingBottom="10dp">
+                    <TextView android:text="Address:" style="@style/DetailLabel" />
+                    <TextView android:id="@+id/tv_detail_address"
+                        style="@style/DetailValue"
+                        tools:text="141 Le Van Sy, Ho Chi Minh City" />
+                </TableRow>
+
+                <TableRow android:paddingBottom="10dp">
+                    <TextView android:text="TEL:" style="@style/DetailLabel" />
+                    <TextView android:id="@+id/tv_detail_phone"
+                        style="@style/DetailValue"
+                        tools:text="0306951234" />
+                </TableRow>
+
+                <TableRow android:paddingBottom="10dp">
+                    <TextView android:text="Clinic:" style="@style/DetailLabel" />
+                    <TextView android:id="@+id/tv_detail_clinic"
+                        style="@style/DetailValue"
+                        tools:text="HahaVC – District 1 (CN1-000)" />
+                </TableRow>
+
+                <TableRow android:paddingBottom="10dp">
+                    <TextView android:text="Vaccine Name:" style="@style/DetailLabel" />
+                    <TextView android:id="@+id/tv_detail_vaccine"
+                        style="@style/DetailValue"
+                        tools:text="Covaxin" />
+                </TableRow>
+
+                <TableRow android:paddingBottom="10dp">
+                    <TextView android:text="Vaccination Date:" style="@style/DetailLabel" />
+                    <TextView android:id="@+id/tv_detail_date"
+                        style="@style/DetailValue"
+                        tools:text="2025-09-29 19:00:32" />
+                </TableRow>
+
+                <TableRow>
+                    <TextView android:text="Status:" style="@style/DetailLabel" />
+                    <TextView android:id="@+id/tv_detail_status"
+                        android:textColor="#00AA00"
+                        android:textStyle="bold"
+                        style="@style/DetailValue"
+                        tools:text="Injected" />
+                </TableRow>
+            </TableLayout>
+        </LinearLayout>
+
+        <!-- Nút xuất file -->
+        <Button
+            android:id="@+id/btn_export_file"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Export Record File"
+            android:layout_marginTop="8dp"
+            android:padding="12dp"
+            android:backgroundTint="?attr/colorPrimary"
+            android:textColor="@android:color/white"
+            android:elevation="3dp" />
+
+    </LinearLayout>
+</ScrollView>

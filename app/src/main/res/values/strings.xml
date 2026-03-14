@@ -1,0 +1,9 @@
+<resources>
+    <string name="app_name">Vaccination</string>
+
+    <string name="select_vaccine">Chọn loại vaccine</string>
+    <string name="select_clinic">Chọn trung tâm tiêm</string>
+
+    <string name="vaccine_icon">Vaccine icon</string>
+    <string name="campaign_image">campaign image</string>
+</resources>

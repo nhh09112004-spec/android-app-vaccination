@@ -1,0 +1,155 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#E8F5E9"
+    android:padding="20dp"
+    tools:context=".ui.admin.AddInventoryActivity">
+
+    <LinearLayout
+        android:orientation="vertical"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:gravity="center_horizontal">
+
+        <!-- 🔹 Header -->
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Add Vaccine to Inventory"
+            android:textSize="24sp"
+            android:textStyle="bold"
+            android:textColor="#2E7D32"
+            android:gravity="center"
+            android:layout_marginBottom="20dp"
+            android:background="@android:color/transparent" />
+
+        <!-- 🔹 Form container -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:background="@android:color/white"
+            android:elevation="4dp"
+            android:padding="20dp"
+            android:layout_margin="8dp"
+            android:clipToOutline="true">
+
+            <!-- Clinic ID -->
+            <TextView
+                android:id="@+id/tvClinicId"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Clinic ID:"
+                android:textStyle="bold"
+                android:textColor="#1B5E20"
+                android:textSize="16sp"
+                android:layout_marginBottom="8dp" />
+
+            <!-- Choose Vaccine -->
+            <TextView
+                android:id="@+id/tvChon"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Choose Vaccine:"
+                android:textStyle="bold"
+                android:textColor="#1B5E20"
+                android:textSize="16sp"
+                android:layout_marginBottom="8dp" />
+
+            <Spinner
+                android:id="@+id/spinnerVaccine"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginBottom="12dp"
+                android:background="@android:drawable/btn_dropdown"
+                android:padding="8dp" />
+
+            <!-- Vaccine ID -->
+            <EditText
+                android:id="@+id/edtVaccineId"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:hint="Vaccine ID"
+                android:enabled="false"
+                android:background="@android:drawable/edit_text"
+                android:padding="10dp" />
+
+            <!-- Vaccine Name -->
+            <EditText
+                android:id="@+id/edtVaccineName"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:hint="Vaccine Name"
+                android:enabled="false"
+                android:background="@android:drawable/edit_text"
+                android:padding="10dp"
+                android:layout_marginTop="8dp" />
+
+            <!-- Manufacturer -->
+            <EditText
+                android:id="@+id/edtManufacturer"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:hint="Manufacturer"
+                android:enabled="false"
+                android:background="@android:drawable/edit_text"
+                android:padding="10dp"
+                android:layout_marginTop="8dp" />
+
+            <!-- Production Date -->
+            <EditText
+                android:id="@+id/edtProductionDate"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:hint="Production Date (dd/MM/yyyy)"
+                android:background="@android:drawable/edit_text"
+                android:padding="10dp"
+                android:layout_marginTop="8dp" />
+
+            <!-- Expiry Date -->
+            <EditText
+                android:id="@+id/edtExpiryDate"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:hint="Expiry Date (dd/MM/yyyy)"
+                android:background="@android:drawable/edit_text"
+                android:padding="10dp"
+                android:layout_marginTop="8dp" />
+
+            <!-- Received Date -->
+            <EditText
+                android:id="@+id/edtReceivedDate"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:hint="Received Date (dd/MM/yyyy)"
+                android:background="@android:drawable/edit_text"
+                android:padding="10dp"
+                android:layout_marginTop="8dp" />
+
+            <!-- Quantity -->
+            <EditText
+                android:id="@+id/edtQuantity"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:hint="Quantity"
+                android:inputType="number"
+                android:background="@android:drawable/edit_text"
+                android:padding="10dp"
+                android:layout_marginTop="8dp" />
+
+            <!-- Save Button -->
+            <Button
+                android:id="@+id/btnSaveInventory"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Add to Inventory"
+                android:textColor="@android:color/white"
+                android:textStyle="bold"
+                android:backgroundTint="#43A047"
+                android:layout_marginTop="16dp"
+                android:padding="12dp" />
+        </LinearLayout>
+    </LinearLayout>
+</ScrollView>

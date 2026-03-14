@@ -1,0 +1,154 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#F7F9FB"
+    android:fillViewport="true">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical">
+
+        <!-- Header gradient -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="138dp"
+            android:background="?attr/colorPrimary"
+            android:gravity="center">
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="💉 Vaccine Details"
+                android:textColor="@android:color/white"
+                android:textSize="22sp"
+                android:textStyle="bold" />
+        </LinearLayout>
+
+        <!-- Nội dung chính -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:padding="16dp"
+            android:translationY="-60dp">
+
+            <!-- Thẻ hiển thị nội dung -->
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:background="@android:color/white"
+                android:elevation="3dp"
+                android:padding="16dp"
+                android:clipToOutline="true"
+                android:layout_margin="8dp"
+                android:layout_gravity="center">
+
+                <!-- Ảnh vaccine -->
+                <ImageView
+                    android:id="@+id/imgVaccine"
+                    android:layout_width="match_parent"
+                    android:layout_height="200dp"
+                    android:layout_marginBottom="12dp"
+                    android:scaleType="centerCrop"
+                    android:src="@drawable/syringe_24px"
+                    android:background="@drawable/rounded_bg_light"
+                    android:contentDescription="Vaccine Image"/>
+
+                <!-- Tên Vaccine -->
+                <TextView
+                    android:id="@+id/txtVaccineName"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="Vaccine Name"
+                    android:textColor="#111111"
+                    android:textSize="22sp"
+                    android:textStyle="bold"
+                    android:gravity="center"
+                    android:paddingBottom="8dp"/>
+
+                <!-- Thông tin vaccine -->
+                <TextView
+                    android:id="@+id/txtManufacturer"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="Manufacturer: Pfizer"
+                    android:textColor="#333333"
+                    android:textSize="16sp"
+                    android:paddingBottom="4dp"/>
+
+                <TextView
+                    android:id="@+id/txtProductionDate"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="Production Date: 2025-01-12"
+                    android:textColor="#333333"
+                    android:textSize="16sp"
+                    android:paddingBottom="4dp"/>
+
+                <TextView
+                    android:id="@+id/txtExpiryDate"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="Expiry Date: 2027-01-12"
+                    android:textColor="#333333"
+                    android:textSize="16sp"
+                    android:paddingBottom="4dp"/>
+
+                <TextView
+                    android:id="@+id/txtPrice"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="Price: $29.99"
+                    android:textColor="?attr/colorPrimary"
+                    android:textStyle="bold"
+                    android:textSize="18sp"
+                    android:paddingBottom="12dp"/>
+
+                <!-- Mô tả -->
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="Description:"
+                    android:textStyle="bold"
+                    android:textColor="#444444"
+                    android:textSize="16sp"
+                    android:paddingBottom="4dp"/>
+
+                <!-- ⚡ NestedScrollView riêng cho mô tả -->
+                <androidx.core.widget.NestedScrollView
+                    android:layout_width="match_parent"
+                    android:layout_height="150dp"
+                    android:background="@drawable/rounded_bg_light"
+                    android:padding="8dp"
+                    android:scrollbars="vertical">
+
+                    <TextView
+                        android:id="@+id/txtDescription"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:text="Description of vaccine here...\n\nThis vaccine helps prevent infectious diseases and strengthens immunity. It is widely used across many countries with proven effectiveness and safety.\n\nPlease consult a healthcare professional before use.\n\nLorem ipsum dolor sit amet, consectetur adipiscing elit. Vestibulum nec sapien sed nulla lacinia sodales. Sed sed nibh a mi vehicula sodales in nec ipsum. Curabitur a justo et sapien placerat pharetra.\n\nDonec fringilla, elit vel tincidunt pulvinar, justo purus mattis erat, ac tristique nisl lorem nec justo. Nam vel nisl lorem. Maecenas sed est augue."
+                        android:textColor="#555555"
+                        android:textSize="15sp"
+                        android:lineSpacingExtra="4dp" />
+                </androidx.core.widget.NestedScrollView>
+            </LinearLayout>
+
+            <!-- Nút hành động -->
+            <Button
+                android:id="@+id/btnViewClinics"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="16dp"
+                android:layout_marginBottom="32dp"
+                android:text="View Available Clinics"
+                android:backgroundTint="?attr/colorPrimary"
+                android:textColor="@android:color/white"
+                android:textStyle="bold"
+                android:padding="14dp" />
+        </LinearLayout>
+    </LinearLayout>
+</ScrollView>

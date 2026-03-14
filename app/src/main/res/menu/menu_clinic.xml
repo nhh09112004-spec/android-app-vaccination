@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <item
+        android:id="@+id/nav_home_admin"
+        android:icon="@drawable/home_app_logo_24px"
+        android:title="Home" />
+
+        <item
+            android:id="@+id/nav_chekin"
+            android:icon="@drawable/camera_24px"
+            android:title="checkin" />
+
+      <item
+          android:id="@+id/nav_Campaign"
+          android:icon="@drawable/campaign_24px"
+          android:title="Edit Campaign" />
+
+    <item
+        android:id="@+id/nav_accountClinic"
+        android:icon="@drawable/account_circle_24px"
+        android:title="Account" />
+
+
+</menu>

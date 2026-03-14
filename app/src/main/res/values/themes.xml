@@ -1,0 +1,15 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+
+    <style name="Base.Theme.Vaccination" parent="Theme.Material3.DayNight.NoActionBar">
+        <!-- Màu chủ đạo -->
+        <item name="colorPrimary">#007BFF</item>
+        <item name="colorPrimaryContainer">#007BFF</item>
+        <item name="colorOnPrimary">#FFFFFF</item>
+
+        <!-- Thanh trạng thái -->
+        <item name="android:statusBarColor">#007BFF</item>
+        <item name="android:navigationBarColor">#007BFF</item>
+    </style>
+
+    <style name="Theme.Vaccination" parent="Base.Theme.Vaccination" />
+</resources>
